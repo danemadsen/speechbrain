@@ -1,0 +1,16 @@
+# Core requirements for G2P ONNX export
+torch>=1.9.0
+speechbrain>=0.5.0
+onnx>=1.10.0
+onnxruntime>=1.10.0
+numpy>=1.19.0
+
+# Optional dependencies for enhanced functionality
+onnxruntime-gpu>=1.10.0  # For GPU inference testing
+onnx-tools>=1.6.0        # For model optimization and utilities
+hyperpyyaml>=1.1.0       # Required by SpeechBrain
+torchaudio>=0.9.0        # Required by SpeechBrain
+
+# Development and testing
+pytest>=6.0.0           # For running tests
+tqdm>=4.60.0            # Progress bars (used in SpeechBrain)
